@@ -115,9 +115,6 @@ Below are some screenshots to illustrate the main features and UI of EduVidGenAi
 ### 3. Generate Video Page
 ![Generate Video Page](Backend/assests/Generate_video.png)
 
-### 4. Error Correction Loop
-![Error Correction Loop](Backend/assests/ErrorCorrection.png).
-
 ## ⚙️ Configuration
 
 - **Supabase:** Set your Supabase credentials in the backend config/environment.
